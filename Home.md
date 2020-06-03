@@ -1,4 +1,6 @@
 Welcome to the Twitter-Sentiment-Analysis wiki!
+
+
 Literature survey:
 * B Liu, “Sentiment analysis and opinion mining “, Synthesis lectures on human language technologies, 2012 -(5329).
 * Efthymios Kouloumpis, Theresa Wilson, Johanna Moore ,”Twitter Sentiment Analysis: The Good the Bad and the OMG!” – (1310) 
