@@ -14,3 +14,27 @@ Top researchers based on h index:
 * Liang Huang - 75
 * Johanna Moore - 56
 * Preslav Nakov - 43
+
+Discussion:
+The paper that is similar to my project is "Twitter as a Corpus for Sentiment Analysis and Opinion Mining", by Alexander Pak, Patrick Paroubek
+
+* The keywords to look into the title are Twitter Sentiment Analysis.
+* The paper clearly mentions the models employed in the paper and how they closely align by my project.
+* They show how to automatically collect a corpus for sentiment analysis and opinion mining purposes which is the first step in my project.They then perform linguistic analysis of the collected corpus and explain discovered phenomena elaborately.
+
+Key Technologies :
+*Multinomial Na ̈ıve Bayes classifier
+*Support Vector Machines (SVM)
+
+
+Feature Extraction:
+* unigrams, bigrams and n-grams
+* n-grams with POS
+
+Similarities presented :
+* Filtering of texts - removing URL links, Twitter user names ,special words, and emoticons.
+* Tokenization
+* Removing stopwords 
+* Constructing n-grams
+
+
