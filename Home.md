@@ -39,9 +39,9 @@ Similarities presented :
 
 Relevance/benefit to my project:
 * authors used Twitter to collect training data and then to perform a sentiment search. The approach is similar.
-*The authors construct corpus by also using emoticons to obtain “positive” and “negative” samples, and then use various classifiers. 
-*The best result was obtained by the Na ̈ıve Bayes classifier with a mutual information measure for feature selection. The authors were able to obtain up to 81% of accuracy on their test set.
-*But, the method showed a bad performance with three classes (“negative”, “positive” and “neutral”).
+* The authors construct corpus by also using emoticons to obtain “positive” and “negative” samples, and then use various classifiers. 
+* The best result was obtained by the Na ̈ıve Bayes classifier with a mutual information measure for feature selection. The authors were able     to obtain up to 81% of accuracy on their test set.
+* But, the method showed a bad performance with three classes (“negative”, “positive” and “neutral”).
 
 Future Work:
 *multilingual sentiment classifier
